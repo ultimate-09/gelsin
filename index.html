@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f3" />
+    <meta
+      name="description"
+      content="Türkiye'de ve dünyada eşya taşıma ilanlarını ve gezgin rotalarını keşfedin."
+    />
+    <title>TaşıGetir — Yolculuklar buluşsun, eşyalar ulaşsın</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="TaşıGetir ana sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 17.5 16 6l11 11.5-11 9L5 17.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+            <path d="M11 17h10M16 12v10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>taşı<span class="brand-accent">getir</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a class="nav-link active" href="#kesfet">Keşfet</a>
+        <a class="nav-link" href="#nasil-calisir">Nasıl çalışır?</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-button" id="login-button" type="button">Giriş yap</button>
+        <button class="button button-dark button-small" data-open-create type="button">
+          <span aria-hidden="true">＋</span> İlan oluştur
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="kesfet">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOLCULUĞUN GÜCÜNÜ PAYLAŞ</div>
+          <h1>Yolculuklar buluşsun,<br /><span>eşyalar ulaşsın.</span></h1>
+          <p>Şehirler arası ya da dünyanın öbür ucuna. Eşyasını göndermek isteyenlerle yola çıkan gezginleri buluşturuyoruz.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ilanlar">İlanları keşfet <span aria-hidden="true">↗</span></a>
+            <button class="button button-quiet" data-open-create type="button"><span aria-hidden="true">＋</span> Yolculuğunu paylaş</button>
+          </div>
+          <div class="social-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar avatar-one">E</span><span class="avatar avatar-two">S</span><span class="avatar avatar-three">A</span>
+            </div>
+            <span><strong>2.400+</strong> yolculuk eşleşti</span>
+            <span class="proof-divider"></span>
+            <span class="rating">★ 4.9</span>
+            <span>topluluk puanı</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Türkiye'den dünyaya uzanan örnek yolculuk rotaları">
+          <div class="art-glow"></div>
+          <div class="art-topline"><span class="live-pulse"></span> TOPLULUKTAN CANLI ROTALAR <span>↗</span></div>
+          <svg class="route-art" viewBox="0 0 580 390" role="img" aria-label="İstanbul, Berlin ve İzmir arasında örnek rota çizgileri">
+            <defs>
+              <pattern id="dot-grid" width="21" height="21" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="1" r="1" fill="#d7dfd8" />
+              </pattern>
+              <linearGradient id="route-gradient" x1="0" x2="1">
+                <stop offset="0" stop-color="#6b977c" />
+                <stop offset="1" stop-color="#d8a56b" />
+              </linearGradient>
+            </defs>
+            <rect width="580" height="390" fill="url(#dot-grid)" />
+            <path class="land-shape" d="M98 122 131 103l19-29 30 9 23-22 41 13 13 30 30 5 5 27 38 12 4 25-32 19-17 36-36 6-14 32-27-12-29 19-20-26-30 4-9-24-36-5-8-30 18-21-26-27Z" />
+            <path class="land-shape land-secondary" d="m349 164 30-23 42 5 19 24 31 9 15 26-18 17 2 34-28 15-14 35-27 4-18-26-30-8-8-34-28-15 10-24-12-23Z" />
+            <path class="route-line route-one" d="M272 205 Q 354 118 440 164" />
+            <path class="route-line route-two" d="M272 205 Q 226 277 200 300" />
+            <path class="route-line route-three" d="M200 300 Q 310 283 440 164" />
+            <g class="map-pin pin-istanbul"><circle r="8" /><circle class="pin-core" r="3" /><text x="13" y="-10">İstanbul</text></g>
+            <g class="map-pin pin-berlin"><circle r="8" /><circle class="pin-core" r="3" /><text x="13" y="-10">Berlin</text></g>
+            <g class="map-pin pin-izmir"><circle r="8" /><circle class="pin-core" r="3" /><text x="-46" y="24">İzmir</text></g>
+          </svg>
+          <div class="route-chip chip-berlin"><span class="chip-icon">✈</span><span><b>Berlin → İstanbul</b><small>4 kg boş alan · 29 Ara</small></span><strong>€45</strong></div>
+          <div class="route-chip chip-izmir"><span class="chip-icon">↗</span><span><b>İzmir → Ankara</b><small>Özel araç · 26 Ara</small></span><strong>₺650</strong></div>
+          <div class="map-legend"><span><i class="legend-dot green"></i> Ulusal</span><span><i class="legend-dot amber"></i> Uluslararası</span></div>
+        </div>
+        <div class="hero-bottom">
+          <span>HER YOLCULUK BİR FIRSAT</span>
+          <span>01 — 03</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Platform özellikleri">
+        <div class="trust-item"><span class="trust-icon">✳</span><span><b>Birlikte daha sürdürülebilir</b><small>Var olan yolculukları değerlendirin</small></span></div>
+        <div class="trust-item"><span class="trust-icon trust-icon-sand">◇</span><span><b>Topluluk odaklı</b><small>Yol arkadaşını güvenle bul</small></span></div>
+        <div class="trust-item"><span class="trust-icon trust-icon-blue">↗</span><span><b>Şehirden dünyaya</b><small>Yerel ve uluslararası rotalar</small></span></div>
+        <div class="trust-stat"><b>18<span>+</span></b><small>ülkede aktif</small></div>
+      </section>
+
+      <section class="discover-section" id="ilanlar">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> TOPLULUKTAN YOLCULUKLAR</div>
+            <h2>Sana uyan bir rota <span>bul.</span></h2>
+            <p>Aktif ilanlara göz at, yolculuğuna uygun eşleşmeyi yakala.</p>
+          </div>
+          <button class="button button-outline" data-open-create type="button"><span aria-hidden="true">＋</span> İlan ver</button>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="İlan kapsamı">
+            <button class="filter-tab active" data-filter="all" type="button">Tüm ilanlar <span id="count-all">0</span></button>
+            <button class="filter-tab" data-filter="ulusal" type="button">🇹🇷 Ulusal</button>
+            <button class="filter-tab" data-filter="uluslararasi" type="button">🌍 Uluslararası</button>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Şehir veya ülke ara..." aria-label="Şehir veya ülke ara" />
+            <kbd>⌘ K</kbd>
+          </label>
+        </div>
+
+        <div class="listing-layout">
+          <div class="listing-main">
+            <div class="results-heading"><span id="results-label">Öne çıkan ilanlar</span><button class="sort-button" id="sort-button" type="button">En yeni <span aria-hidden="true">⌄</span></button></div>
+            <div class="listing-grid" id="listing-grid" aria-live="polite"></div>
+            <div class="empty-state hidden" id="empty-state">
+              <span>⌕</span><h3>Bu aramayla eşleşen ilan yok</h3><p>Farklı bir şehir deneyebilir veya yeni ilan oluşturabilirsin.</p>
+              <button class="button button-outline" data-open-create type="button">İlan oluştur</button>
+            </div>
+          </div>
+
+          <aside class="side-column">
+            <div class="route-map-card">
+              <div class="side-card-heading"><div><span class="eyebrow">ROTA AĞI</span><h3>Yollar açık.</h3></div><span class="map-compass">N<br />↑</span></div>
+              <div class="mini-map">
+                <svg viewBox="0 0 300 210" role="img" aria-label="Aktif ilanların şematik rota haritası">
+                  <defs><pattern id="mini-grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#cbd7cd" /></pattern></defs>
+                  <rect width="300" height="210" fill="url(#mini-grid)" />
+                  <path d="m30 80 20-20 27 4 13-21 25 7 11 22 21-2 12 22 25-1 16 20-18 19-30 2-17 20-23-8-18 15-16-18-24 0-5-23-22-9 8-20Z" fill="#e1eadf" />
+                  <path d="m169 75 28-14 29 10 16 19 27 8 9 20-18 12-4 23-25 7-14-19-20-3-7-24-23-13Z" fill="#e1eadf" />
+                  <path class="mini-route" d="M116 111 Q170 55 221 95" /><path class="mini-route national" d="M116 111 Q106 145 91 161" /><path class="mini-route" d="M91 161 Q156 162 221 95" />
+                  <circle class="mini-pin" cx="116" cy="111" r="4" /><circle class="mini-pin" cx="221" cy="95" r="4" /><circle class="mini-pin mini-pin-green" cx="91" cy="161" r="4" />
+                  <text x="123" y="106">İstanbul</text><text x="228" y="90">Berlin</text><text x="62" y="180">İzmir</text>
+                </svg>
+                <div class="map-zoom"><button type="button" aria-label="Yakınlaştır">＋</button><button type="button" aria-label="Uzaklaştır">−</button></div>
+                <span class="map-caption"><span class="live-pulse"></span> Canlı rota ağı</span>
+              </div>
+              <div class="map-footer"><span><i class="legend-dot green"></i> Ulusal</span><span><i class="legend-dot amber"></i> Uluslararası</span><b id="route-count">0 rota</b></div>
+            </div>
+            <div class="community-card" id="nasil-calisir">
+              <div class="community-icon">✳</div>
+              <div class="eyebrow">DAHA AZ BOŞ YOL</div>
+              <h3>Yolun zaten oradaysa, paylaş.</h3>
+              <p>Boş bagaj alanını değerlendir; birinin aradığı şeyi ona ulaştır.</p>
+              <button class="community-link" data-open-create type="button">Yolculuk ekle <span>↗</span></button>
+              <div class="community-decoration" aria-hidden="true">↗</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">↗</span><span>taşı<span class="brand-accent">getir</span></span></a><span>İyi yolculuklar, güzel karşılaşmalar.</span><span>Bir topluluk prototipidir · 2026</span></footer>
+    </main>
+
+    <div class="modal-backdrop hidden" id="create-modal" role="presentation">
+      <section class="dialog create-dialog" role="dialog" aria-modal="true" aria-labelledby="create-title">
+        <div class="dialog-header"><div><div class="eyebrow"><span class="eyebrow-dot"></span> TOPLULUĞA KATIL</div><h2 id="create-title">Yeni ilan oluştur</h2></div><button class="icon-button" data-close-modal type="button" aria-label="Pencereyi kapat">×</button></div>
+        <div class="create-types" role="group" aria-label="İlan türü"><button class="create-type active" type="button" data-kind="request"><span>📦</span><b>Eşya göndereceğim</b><small>Bir gezginden yardım iste</small></button><button class="create-type" type="button" data-kind="trip"><span>🧳</span><b>Yolculuk yapıyorum</b><small>Boş alanını paylaş</small></button></div>
+        <form id="create-form">
+          <div class="form-row"><label>Çıkış noktası<input name="from" required placeholder="Örn. İzmir, Türkiye" /></label><label>Varış noktası<input name="to" required placeholder="Örn. Ankara, Türkiye" /></label></div>
+          <label>İlan başlığı<input name="title" required maxlength="90" placeholder="Neyi göndermek veya taşımak istiyorsun?" /></label>
+          <div class="form-row"><label>Rota kapsamı<select name="scope" required><option value="ulusal">Ulusal · Türkiye içi</option><option value="uluslararasi">Uluslararası</option></select></label><label>Yolculuk / teslim tarihi<input name="date" type="date" required /></label></div>
+          <label>Ödül (₺)<input name="reward" type="number" min="0" required placeholder="Örn. 500" /></label>
+          <div class="fee-preview"><span>Örnek hizmet bedeli <b id="fee-amount">₺0</b></span><small>Bu prototipte gerçek ödeme alınmaz.</small></div>
+          <p class="form-error hidden" id="form-error" role="alert"></p>
+          <button class="button button-primary form-submit" type="submit">İlanı yayınla <span>↗</span></button>
+          <p class="form-note">Devam ederek <a href="#nasil-calisir">topluluk kurallarını</a> kabul etmiş olursun.</p>
+        </form>
+      </section>
+    </div>
+
+    <div class="modal-backdrop hidden" id="tracking-modal" role="presentation">
+      <section class="dialog tracking-dialog" role="dialog" aria-modal="true" aria-labelledby="tracking-title">
+        <div class="dialog-header"><div><div class="eyebrow">TESLİMAT YOLCULUĞU</div><h2 id="tracking-title">İlan takibi</h2></div><button class="icon-button" data-close-modal type="button" aria-label="Pencereyi kapat">×</button></div>
+        <div class="tracking-route"><span class="route-from" id="tracking-from"></span><span class="route-dash">·············</span><span class="route-to" id="tracking-to"></span></div>
+        <div class="tracking-steps" id="tracking-steps"></div>
+        <div class="tracking-footer"><span>Ödül <b id="tracking-reward"></b></span><span class="demo-label">Örnek takip görünümü</span></div>
+      </section>
+    </div>
+
+    <aside class="chat-drawer hidden" id="chat-drawer" aria-label="İlan sahibiyle mesajlaşma">
+      <div class="chat-header"><div class="chat-avatar" id="chat-avatar">E</div><div><b id="chat-name">Gezgin</b><small><span class="online-dot"></span> İlan sahibi · örnek sohbet</small></div><button class="icon-button" id="close-chat" type="button" aria-label="Sohbeti kapat">×</button></div>
+      <div class="chat-route" id="chat-route"></div>
+      <div class="chat-safety">Güvenliğin için kişisel ve ödeme bilgilerini sohbetten paylaşma.</div>
+      <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+      <form class="chat-form" id="chat-form"><input id="chat-input" autocomplete="off" placeholder="Mesajını yaz..." aria-label="Mesajını yaz" /><button type="submit" aria-label="Mesaj gönder">↑</button></form>
+      <div class="chat-demo-note">Mesajlar bu prototipte yalnızca geçici olarak tutulur.</div>
+    </aside>
+    <div class="toast hidden" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
